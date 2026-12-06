@@ -13,7 +13,7 @@
   <tr>
     <td align="center"><strong>Domains</strong><br>Data Science, AI/ML, Data Analytics, Software Engineering, ML Engineer</td>
     <td align="center"><strong>Region</strong><br>🇺🇸 USA</td>
-    <td align="center"><strong>Next job fetch in</strong><br>00 hours: 58 minutes</td>
+    <td align="center"><strong>Next job fetch in</strong><br>00 hours: 49 minutes</td>
     <td align="center"><strong>Experience</strong><br>0-2 years</td>
   </tr>
 </table>
@@ -72,15 +72,20 @@ To use the PDF resume parser, place your resume at `resume/resume.pdf`. The work
 ## Latest Matches
 
 <!-- JOBS:START -->
-_Last updated: 2026-12-05 20:02 UTC_
+_Last updated: 2026-12-06 02:11 UTC_
 
-**Showing 1859 roles across 152 posting dates.** H-1B sponsor matches: **96**.
+**Showing 1843 roles across 153 posting dates.** H-1B sponsor matches: **81**.
 
-### 2026-12-05 · 6 roles · 1 H-1B sponsor match
+### 2026-12-06 · 1 role · 0 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| Distinguished Engineer - AI | Capital One | Bangalore, In | Not specified | ✅ Yes | 4% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Bangalore-In/Distinguished-Engineer---AI_R1006954-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
+| Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels | Keyrock | Brussels | Not specified | ❌ No | 11% | <a href="https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
+
+### 2026-12-05 · 5 roles · 0 H-1B sponsor matches
+
+| Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
+| --- | --- | --- | ---: | --- | ---: | --- |
 | AI Data Consultant | Turner & Townsend | Indianapolis, Indiana, United States | Not specified | ❌ No | 26% | <a href="https://jobs.smartrecruiters.com/TurnerTownsend/744000165370009"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Machine Learning Engineer | Seven Research | New York | Not specified | ❌ No | 22% | <a href="https://job-boards.greenhouse.io/sevenresearch/jobs/5503414008"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Machine Learning Engineer - Summer Intern | Seven Research | New York | Not specified | ❌ No | 22% | <a href="https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -124,7 +129,7 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Backend Software Engineer II | AbbVie | North Chicago, IL, United States | Not specified | ❌ No | 4% | <a href="https://jobs.smartrecruiters.com/AbbVie/3743990017239486"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Full-Stack Software Engineer II | AbbVie | Mettawa, IL, United States | Not specified | ❌ No | 4% | <a href="https://jobs.smartrecruiters.com/AbbVie/3743990017239376"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-12-03 · 36 roles · 1 H-1B sponsor match
+### 2026-12-03 · 37 roles · 1 H-1B sponsor match
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
@@ -142,6 +147,7 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Data Science Expert - Analytical Review | Gramian Consulting Group | United States | Not specified | ❌ No | 19% | <a href="https://jobs.workable.com/view/cFhKcU4GCHDS4uy33AxRmp/remote-data-science-expert---analytical-review-in-united-states-at-gramian-consulting-group"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer, Inference Services - Multicloud | OpenAI | San Francisco | Not specified | ❌ No | 19% | <a href="https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data Analyst, Master Data Management, Supply Chain | Pure Storage | Santa Clara, California | Not specified | ❌ No | 15% | <a href="https://job-boards.greenhouse.io/purestorage/jobs/8444445"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
+| Platform DevOps Engineer II | Vail Systems | Greater Chicago Area | 2 | ❌ No | 15% | <a href="https://jobs.lever.co/vailsys/460773b4-37d4-45cd-98e5-8706c5fb9216"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer I | Relativity Space | Long Beach, California, United States | Not specified | ❌ No | 15% | <a href="https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | AI/ML Software Developer (req-329) | CATHEXIS | Redwood City, California, United States | Not specified | ❌ No | 11% | <a href="https://jobs.workable.com/view/nLUspLv65BabcyXvEpMbeo/ai%2Fml-software-developer-(req-329)-in-redwood-city-at-cathexis"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data Analyst | neurohire.ai | United States | Not specified | ❌ No | 11% | <a href="https://jobs.workable.com/view/44usEbA6sFRYxwxNEE5XAq/remote-data-analyst-in-united-states-at-neurohire.ai"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -266,13 +272,11 @@ _Last updated: 2026-12-05 20:02 UTC_
 | AI Tutor, Biology - Temporary | SpaceX | Remote, United States | Not specified | ❌ No | 4% | <a href="https://boards.greenhouse.io/spacex/jobs/8962902002?gh_jid=8962902002"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | AI Tutor, Medicine - Temporary | SpaceX | Remote, United States | 2 | ❌ No | 4% | <a href="https://boards.greenhouse.io/spacex/jobs/8962949002?gh_jid=8962949002"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-11-30 · 42 roles · 3 H-1B sponsor matches
+### 2026-11-30 · 40 roles · 1 H-1B sponsor match
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
 | Fullstack Engineer | Airspace Intelligence | Boston, US | Not specified | ✅ Yes | 22% | <a href="https://jobs.ashbyhq.com/airspace-intelligence.com/77960f3f-d131-40b7-93ba-e50fcc608262"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Current Master's - Data Science Internship - Summer 2027 | Capital One | McLean VA | Not specified | ✅ Yes | 4% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Current PhD - Data Science Internship - Summer 2027 | Capital One | McLean VA | Not specified | ✅ Yes | 4% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | 2027 Summer Intern, PhD, Research, Multimodal LLM | Waymo | Mountain View, CA, USA | Not specified | ❌ No | 41% | <a href="https://careers.withwaymo.com/jobs?gh_jid=8418200"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Applied Scientist II - Agentic Experiences | Expedia Group | Washington - Seattle Campus; Austin Domain 11 - HomeAway; USA - California - San Jose | 2 | ❌ No | 33% | <a href="https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Machine-Learning-Scientist-II---Agentic-Experiences_R-109446"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Applied Scientist II - Agentic Experiences | Expedia Group | Washington - Seattle Campus; Austin Domain 11 - HomeAway; USA - California - San Jose | 2 | ❌ No | 33% | <a href="https://expedia.wd108.myworkdayjobs.com/en-US/private/job/Washington---Seattle-Campus/Machine-Learning-Scientist-II---Agentic-Experiences_R-109446-2"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -390,18 +394,12 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Software Engineer, Backend - Core Experience | Base Power | Austin, TX | Not specified | ❌ No | 7% | <a href="https://jobs.ashbyhq.com/base-power/02ca6e34-9827-4183-b05c-b73d06038640"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Development Engineer II | Seated | New York, New York, United States | Not specified | ❌ No | 4% | <a href="https://jobs.workable.com/view/jSvgVo6o8whFLjanbJggwp/software-development-engineer-ii-in-new-york-at-seated"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-11-24 · 37 roles · 8 H-1B sponsor matches
+### 2026-11-24 · 30 roles · 2 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
 | Strategic Finance Analyst II - AI & Data Systems | Snowflake | US-CA-Menlo Park | 2 | ✅ Yes | 26% | <a href="https://jobs.ashbyhq.com/snowflake/e8b43774-6ade-4c0a-ab68-9d92fc4ace7b"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| AI Engineer 4 (Gen AI Platform Services) | Capital One | San Francisco CA | Not specified | ✅ Yes | 7% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/AI-Engineer-4--Gen-AI-Platform-Services-_R1005389-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| AI Engineer 4 (Gen AI Platform Services) | Capital One | San Francisco CA | Not specified | ✅ Yes | 7% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/AI-Engineer-4--Gen-AI-Platform-Services-_R1003498-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| AI Engineer 4 (Gen AI Platform Services: Agentic AI) | Capital One | New York NY | Not specified | ✅ Yes | 7% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-4--Gen-AI-Platform-Services--Agentic-AI-_R1004477-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| AI Engineer 4 (Gen AI Platform Services: Agentic Systems) | Capital One | San Francisco CA | Not specified | ✅ Yes | 7% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/AI-Engineer-4--Gen-AI-Platform-Services--Agentic-Systems-_R1004590-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| AI Engineer 5 (GenAI Platform Services) | Capital One | San Jose CA | Not specified | ✅ Yes | 7% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/AI-Engineer-5--GenAI-Platform-Services-_R1006497-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Infrastructure Engineer, Workflow Engine | Stripe | Seattle, WA | Not specified | ✅ Yes | 7% | <a href="https://stripe.com/jobs/search?gh_jid=8414532"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Machine Learning Engineer 4 | Capital One | Plano, TX | Not specified | ✅ Yes | 7% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Machine-Learning-Engineer-4_R1006322-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Applied AI Engineer, Mid-Market Enterprise | OpenAI | San Francisco | Not specified | ❌ No | 30% | <a href="https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Applied AI Engineer, Mid-Market Enterprise | OpenAI | San Francisco | Not specified | ❌ No | 30% | <a href="https://jobs.ashbyhq.com/openai/f568de05-d557-4e70-aa12-256c637c7ef5"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | AI-Based Scale & Performance Test Automation Intern | Illumio | Sunnyvale, California - HQ | Not specified | ❌ No | 26% | <a href="https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -421,7 +419,6 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Software Engineer, Space Foundations — Search & Databases | OpenAI | Seattle | Not specified | ❌ No | 15% | <a href="https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Hardware/Production Test Software Engineer | Astranis | San Francisco, CA | 2 | ❌ No | 11% | <a href="https://job-boards.greenhouse.io/astranis/jobs/4731856006"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Site Reliability / Cloud Platform Engineer (Agent Infra) | Baseten | San Francisco | Not specified | ❌ No | 11% | <a href="https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Software Engineer Fullstack - Stage Lyon - Theodo | Theodo | Lyon | Not specified | ❌ No | 11% | <a href="https://jobs.lever.co/theodo/29015fa4-7c0b-4c5e-b294-5afaaeadc78e"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | 1792 - Software Engineer | Sigma Defense | Norfolk, Virginia, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/nmaiecFZM4bYdECktiqvJH/hybrid-1792---software-engineer-in-norfolk-at-sigma-defense"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | 1798 - 390 Software Application Developer | Sigma Defense | Dahlgren, Virginia, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/eEUf89B4Ey9T4Y128E7WbY/1798---390-software-application-developer-in-dahlgren-at-sigma-defense"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data Engineer | ZipLiens | Franklin, Tennessee, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/8fNnF4DtVvnq3a9P6ebnFV/hybrid-data-engineer-in-franklin-at-zipliens"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -481,14 +478,13 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Systems Engineer - Network Data Plane Software | Cloudflare | Hybrid | Not specified | ❌ No | 7% | <a href="https://boards.greenhouse.io/cloudflare/jobs/8401119?gh_jid=8401119"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Systems Engineer - Network Software Performance | Cloudflare | Hybrid | Not specified | ❌ No | 7% | <a href="https://boards.greenhouse.io/cloudflare/jobs/8401122?gh_jid=8401122"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-11-20 · 19 roles · 4 H-1B sponsor matches
+### 2026-11-20 · 18 roles · 3 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
 | AI/ML Engineer Intern – Generative AI, PhD – Summer 2027 (Mountain View, CA) | LinkedIn | Mountain View, CA, United States | Not specified | ✅ Yes | 11% | <a href="https://jobs.smartrecruiters.com/LinkedIn3/744000162623639"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | AI/ML Engineer Intern – Search and Recommender Systems, PhD – Summer 2027 (Mountain View, CA) | LinkedIn | Mountain View, CA, United States | Not specified | ✅ Yes | 7% | <a href="https://jobs.smartrecruiters.com/LinkedIn3/744000162623368"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA) | LinkedIn | Mountain View, CA, United States | Not specified | ✅ Yes | 7% | <a href="https://jobs.smartrecruiters.com/LinkedIn3/744000162628808"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Machine Learning Engineer 4 | Capital One | McLean VA | Not specified | ✅ Yes | 7% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Machine-Learning-Engineer-4_R1001564-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Intern, AI/ML, Vehicle Infotainment, Summer 2027 | Lucid Motors | Newark, CA | Not specified | ❌ No | 63% | <a href="https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | AI Research Intern | OpusClip | Mountain View | Not specified | ❌ No | 33% | <a href="https://jobs.ashbyhq.com/opusclip/1966160d-8b4a-40f8-96c5-39a6d81122c2"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data Scientist, Integrity | OpenAI | San Francisco | Not specified | ❌ No | 33% | <a href="https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -532,12 +528,11 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Data Analyst | MSR-FSR | Taylor, Texas, United States | Not specified | ❌ No | 4% | <a href="https://jobs.workable.com/view/7cxtZtsXzSs9MHwjFshbzf/data-analyst-in-taylor-at-msr-fsr"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Process Engineer, AI Satellites (Starmind) | SpaceX | Bastrop, TX | 1 | ❌ No | 4% | <a href="https://boards.greenhouse.io/spacex/jobs/8954083002?gh_jid=8954083002"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-11-18 · 30 roles · 2 H-1B sponsor matches
+### 2026-11-18 · 29 roles · 1 H-1B sponsor match
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
 | Software Engineer - Customer Experience Engineering | Snowflake | US-WA-Bellevue | Not specified | ✅ Yes | 19% | <a href="https://jobs.ashbyhq.com/snowflake/196f1cca-6ee6-4023-b2e7-9f8ba18d1dae"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Machine Learning Engineer 4 | Capital One | McLean, VA | Not specified | ✅ Yes | 7% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Machine-Learning-Engineer-4_R1001312"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | ML Ops Engineer | Sony Interactive Entertainment | United States, San Diego, CA | Not specified | ❌ No | 41% | <a href="https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6240810004"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data Engineer | A2Z Sync | Denver, Colorado, United States | Not specified | ❌ No | 30% | <a href="https://jobs.workable.com/view/nnn3LatMs6SwvGJnLf6Bfg/remote-data-engineer-in-denver-at-a2z-sync"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer (Entry Level) | Kira | New York or San Francisco | 2 | ❌ No | 30% | <a href="https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -660,7 +655,7 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Software Engineer, Applied AI | Euronet Worldwide, Inc. | Leawood, Kansas, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/k5dw5SmmQEijC3fUjXX6rC/hybrid-software-engineer%2C-applied-ai-in-leawood-at-euronet-worldwide%2C-inc."><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer, Fullstack, Spend Controls | Ramp | New York, NY (HQ) | Not specified | ❌ No | 7% | <a href="https://jobs.ashbyhq.com/ramp/6e717b06-6613-42ad-a1ee-f852a305fa37"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-11-12 · 33 roles · 4 H-1B sponsor matches
+### 2026-11-12 · 34 roles · 4 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
@@ -671,6 +666,7 @@ _Last updated: 2026-12-05 20:02 UTC_
 | AI Engineer | InMobi | San Mateo, CA | 2 | ❌ No | 30% | <a href="https://job-boards.greenhouse.io/inmobi/jobs/8113314"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Applied AI Engineer | Empire State Realty Trust | New York, New York, United States | Not specified | ❌ No | 30% | <a href="https://jobs.lever.co/esrtreit/9ec61f1b-1eeb-44c8-8be2-f25167b83267"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data Scientist Intern [Summer 2027] | Zoox | Foster City, CA | Not specified | ❌ No | 30% | <a href="https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
+| Machine Learning Engineering Intern | Bask Health | United States | Not specified | ❌ No | 30% | <a href="https://jobs.workable.com/view/nHZkWjgC8Z1w329JEqazmi/remote-machine-learning-engineering-intern-in-united-states-at-bask-health"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Full Stack Software Engineer \| Robotics | Gecko Robotics | Pittsburgh | 2 | ❌ No | 26% | <a href="https://jobs.ashbyhq.com/gecko-robotics/e36468fe-2e54-4269-ad7e-c772fa9fa3a0"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | AI Engineer | Senseye | Austin, Texas, United States | Not specified | ❌ No | 22% | <a href="https://jobs.workable.com/view/4gCnzNPnZncKz395yYA1M4/hybrid-ai-engineer-in-austin-at-senseye"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Clinical Research Scientist | Omada Health | Remote, USA | 2 | ❌ No | 22% | <a href="https://job-boards.greenhouse.io/omadahealth/jobs/8346685"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -817,13 +813,12 @@ _Last updated: 2026-12-05 20:02 UTC_
 | --- | --- | --- | ---: | --- | ---: | --- |
 | AI Engineering Intern, Operational Safety [Summer 2027] | Zoox | Foster City, CA | Not specified | ❌ No | 22% | <a href="https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-11-06 · 37 roles · 3 H-1B sponsor matches
+### 2026-11-06 · 36 roles · 2 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| AI Engineer 4 (AI Foundations: World Model, RL, Causal Inference, Sequential Data) | Capital One | McLean VA | Not specified | ✅ Yes | 7% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/AI-Engineer-4--AI-Foundations--World-Model--RL--Causal-Inference--Sequential-Data-_R1005404-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Backend Engineer, Internationalisation | Stripe | Barcelona | Not specified | ✅ Yes | 7% | <a href="https://stripe.com/jobs/search?gh_jid=8353516"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Applied Researcher 5 (AI Foundations: Evaluation and Agentic Workflows) | Capital One | McLean VA | Not specified | ✅ Yes | 4% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Applied-Researcher-5--AI-Foundations--Evaluation-and-Agentic-Workflows-_R1005410-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
+| Research Scientist - Salesforce AI Research | Salesforce | California, Palo Alto | Not specified | ✅ Yes | 4% | <a href="https://salesforce.wd12.myworkdayjobs.com/en-US/Salesforce_Research/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR214107"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data Scientist | neurohire.ai | United States | Not specified | ❌ No | 37% | <a href="https://jobs.workable.com/view/fWgZAJhmBbD4oXajkD3x3V/remote-data-scientist-in-united-states-at-neurohire.ai"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | 2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model) | Waymo | Mountain View, California, United States | Not specified | ❌ No | 33% | <a href="https://careers.withwaymo.com/jobs?gh_jid=8358262"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | 2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation | Waymo | Mountain View, California, United States | Not specified | ❌ No | 33% | <a href="https://careers.withwaymo.com/jobs?gh_jid=8351210"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -859,12 +854,10 @@ _Last updated: 2026-12-05 20:02 UTC_
 | AI Conversation Recording Contributor - Swedish | RWS | Stockholm | Not specified | ❌ No | 4% | <a href="https://jobs.lever.co/rws/50373eb2-a64d-4512-be3b-781e57621d32"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Fluid Systems Engineer, Starlink Infrastructure | SpaceX | Bastrop, TX | 2 | ❌ No | 4% | <a href="https://boards.greenhouse.io/spacex/jobs/8926072002?gh_jid=8926072002"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-11-05 · 16 roles · 2 H-1B sponsor matches
+### 2026-11-05 · 14 roles · 0 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| AI Engineer 4 (AI Foundations) | Capital One | New York NY | Not specified | ✅ Yes | 7% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-4--AI-Foundations-_R1005134-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Applied Researcher 4 (AI Safety & Multimodal) | Capital One | New York NY | Not specified | ✅ Yes | 4% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Applied-Researcher-4--Red-Teaming---Multimodal-_R1005216-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data Science Extern | BetterHelp | US - Remote | Not specified | ❌ No | 41% | <a href="https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data Scientist, Medical Imaging | Axle | Remote | Not specified | ❌ No | 37% | <a href="https://job-boards.greenhouse.io/axle/jobs/5286265007"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Machine Learning Engineer - Agentic AI | DiDi Global | San Jose, CA | Not specified | ❌ No | 26% | <a href="https://job-boards.greenhouse.io/didi/jobs/8356571"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -904,7 +897,7 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Software Engineer - Applied AI | Deepgram | San Francisco, CA | 2 | ❌ No | 11% | <a href="https://jobs.ashbyhq.com/Deepgram/3c9a9729-7ff1-49e3-a388-f108745e4b41"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Freelance Reporter/Analyst – Cybersecurity and AI Law Report and Anti-Corruption Report | ION Group | Remote US | Not specified | ❌ No | 7% | <a href="https://jobs.lever.co/ion/541086b5-9de1-4f65-8038-f9690100b442"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-11-03 · 20 roles · 0 H-1B sponsor matches
+### 2026-11-03 · 19 roles · 0 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
@@ -925,7 +918,6 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Buying & Merchandising AI Analyst | Alo Yoga | Beverly Hills, California, United States | 2 | ❌ No | 11% | <a href="https://boards.greenhouse.io/aloyoga/jobs/6241245004?gh_jid=6241245004"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Embedded Software Engineer, Satellite Antenna (Starlink) | SpaceX | Redmond, WA | 1 | ❌ No | 11% | <a href="https://boards.greenhouse.io/spacex/jobs/8925605002?gh_jid=8925605002"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Founding Software Engineer - Backend | Hypercubic | San Francisco | Not specified | ❌ No | 11% | <a href="https://jobs.ashbyhq.com/hypercubic/497e109c-23cb-4d9a-a00c-14d0ebb86684"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels | Keyrock | Brussels | Not specified | ❌ No | 11% | <a href="https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Full Stack Engineer - Cloud & On Premise | Syntiant | Redwood City, California, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/rYhbKiXx73PXGs7JPvg7SZ/full-stack-engineer---cloud-%26-on-premise-in-redwood-city-at-syntiant"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Full-Stack Engineer (Frontend Leaning) - Studio | ElevenLabs | Remote | Not specified | ❌ No | 7% | <a href="https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
@@ -1210,8 +1202,8 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Data & AI Forward Deployed Engineer | RevStar | Virginia, United States | Not specified | ❌ No | 19% | <a href="https://jobs.workable.com/view/bysxFhi1ohjYehysaqBrzL/remote-data-%26-ai-forward-deployed-engineer-in-virginia-at-revstar"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data & AI Forward Deployed Engineer | RevStar | New Jersey, United States | Not specified | ❌ No | 19% | <a href="https://jobs.workable.com/view/37voZS3VhuKn2ufNWxpSSb/remote-data-%26-ai-forward-deployed-engineer-in-new-jersey-at-revstar"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data & AI Forward Deployed Engineer | RevStar | Maine, United States | Not specified | ❌ No | 19% | <a href="https://jobs.workable.com/view/9NDKnceMNAG6c6o5uFa5Hb/remote-data-%26-ai-forward-deployed-engineer-in-maine-at-revstar"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Data & AI Forward Deployed Engineer | RevStar | District of Columbia, United States | Not specified | ❌ No | 19% | <a href="https://jobs.workable.com/view/qUhGdsVzJ6o2CrFRWs4Md1/remote-data-%26-ai-forward-deployed-engineer-in-district-of-columbia-at-revstar"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data & AI Forward Deployed Engineer | RevStar | New York, New York, United States | Not specified | ❌ No | 19% | <a href="https://jobs.workable.com/view/bxvVkFgci4uHvrPSLk9FR4/remote-data-%26-ai-forward-deployed-engineer-in-new-york-at-revstar"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
+| Data & AI Forward Deployed Engineer | RevStar | District of Columbia, United States | Not specified | ❌ No | 19% | <a href="https://jobs.workable.com/view/qUhGdsVzJ6o2CrFRWs4Md1/remote-data-%26-ai-forward-deployed-engineer-in-district-of-columbia-at-revstar"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data & AI Forward Deployed Engineer | RevStar | Illinois, United States | Not specified | ❌ No | 19% | <a href="https://jobs.workable.com/view/ncdwmmxHRjCVwF27vdxnzK/remote-data-%26-ai-forward-deployed-engineer-in-illinois-at-revstar"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data & AI Forward Deployed Engineer | RevStar | South Carolina, United States | Not specified | ❌ No | 19% | <a href="https://jobs.workable.com/view/7VhyhwNSeV7JeQ7BiQFYhh/remote-data-%26-ai-forward-deployed-engineer-in-south-carolina-at-revstar"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data & AI Forward Deployed Engineer | RevStar | Georgia, United States | Not specified | ❌ No | 19% | <a href="https://jobs.workable.com/view/kaUe24KEcCHM8S8rzodj2C/remote-data-%26-ai-forward-deployed-engineer-in-georgia-at-revstar"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -1567,7 +1559,7 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Machine Learning Engineer, Platform | Brain Co. | New York City, NY | Not specified | ❌ No | 19% | <a href="https://jobs.ashbyhq.com/brainco/61b10a68-9cf6-47d9-b19b-ca9b817fc264"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | RF Silicon Software Engineer (RFIC Engineering) | SpaceX | Redmond, WA | 1 | ❌ No | 11% | <a href="https://boards.greenhouse.io/spacex/jobs/8856971002?gh_jid=8856971002"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-09-29 · 22 roles · 3 H-1B sponsor matches
+### 2026-09-29 · 21 roles · 3 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
@@ -1580,7 +1572,6 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Machine Learning Engineer | Latent | San Francisco | Not specified | ❌ No | 30% | <a href="https://jobs.ashbyhq.com/latent/233bbaac-d589-49f4-a8eb-6bb16673b060"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Research Scientist | Latent | San Francisco | Not specified | ❌ No | 30% | <a href="https://jobs.ashbyhq.com/latent/648fa6e1-52b8-4c43-8cf9-ab80260ecb1d"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Space Systems Engineer, Space Operations | Planet | San Francisco, CA | 2 | ❌ No | 30% | <a href="https://job-boards.greenhouse.io/planetlabs/jobs/8220995"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Data Scientist I | PingWind | Remote | 1 | ❌ No | 22% | <a href="https://jobs.lever.co/pingwind/6929b4ea-eb16-47be-b83d-8ea5a02a7864"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Research Engineer / Research Scientist, RL Frontiers | Anthropic | San Francisco, CA \| New York City, NY \| Seattle, WA | Not specified | ❌ No | 19% | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5438044008"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer - Alt | The Job Sauce | Remote | Not specified | ❌ No | 19% | <a href="https://jobs.ashbyhq.com/The%20Job%20Sauce/0d567110-4abf-4582-8063-502197e03825"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design) | Anthropic | San Francisco, CA \| New York City, NY | Not specified | ❌ No | 15% | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5437172008"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -1816,7 +1807,7 @@ _Last updated: 2026-12-05 20:02 UTC_
 | AI Research Engineer, Computer Vision & VLMs | Palona AI | New York, New York, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/6P5Jr6B2ZsmbAQQM6yVVw1/ai-research-engineer%2C-computer-vision-%26-vlms-in-new-york-at-palona-ai"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | AI Research Engineer, Computer Vision & VLMs | Palona AI | Los Altos, California, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/jvoipNmFg5NioM7RkEKzej/ai-research-engineer%2C-computer-vision-%26-vlms-in-los-altos-at-palona-ai"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-09-11 · 13 roles · 3 H-1B sponsor matches
+### 2026-09-11 · 12 roles · 3 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
@@ -1831,7 +1822,6 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Research Engineer, AI for Chip Design | OpenAI | San Francisco | Not specified | ❌ No | 15% | <a href="https://jobs.ashbyhq.com/openai/bd2b8228-bb0f-42e0-94bd-c853cdd56140"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Data Analyst Role | OpenDataJobs | Washington, District of Columbia, United States | Not specified | ❌ No | 11% | <a href="https://jobs.workable.com/view/xbQhZPx8UYVAt6SKERacib/hybrid-data-analyst-role-in-washington-at-opendatajobs"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Database Conversion (ETL) Programmer | National Information Solutions Cooperative (NISC) | Mandan, ND or Lake Saint Louis, MO | Not specified | ❌ No | 11% | <a href="https://job-boards.greenhouse.io/testnisc/jobs/8197995"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Data Engineer | ProArch | Athens, Georgia, United States | Not specified | ❌ No | 4% | <a href="https://jobs.workable.com/view/gWpp4ARxGzr6i6rzm5TcZP/data-engineer-in-athens-at-proarch"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Nearby AI Internship Program - Marketing & Operation Track | NewsBreak | Mountain View, California, United States | Not specified | ❌ No | 4% | <a href="https://job-boards.greenhouse.io/newsbreak/jobs/4712890006"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
 ### 2026-09-10 · 8 roles · 0 H-1B sponsor matches
@@ -2028,19 +2018,18 @@ _Last updated: 2026-12-05 20:02 UTC_
 | Factory Infrastructure Engineer | Freeform | Los Angeles, CA (On-site) | 2 | ❌ No | 4% | <a href="https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7979541003"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Partner, AI Resilience | Cultivarium | New York, NY or Remote U.S. | Not specified | ❌ No | 4% | <a href="https://jobs.lever.co/convergentresearch/801342e0-5446-4520-b084-04590fc26d3d"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-08-26 · 17 roles · 2 H-1B sponsor matches
+### 2026-08-26 · 16 roles · 1 H-1B sponsor match
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
 | Research Scientist - Salesforce AI Research | Salesforce | California - Palo Alto; California - San Francisco | Not specified | ✅ Yes | 44% | <a href="https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR214107-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Research Scientist - Salesforce AI Research | Salesforce | California - Palo Alto; California - San Francisco | Not specified | ✅ Yes | 44% | <a href="https://salesforce.wd12.myworkdayjobs.com/en-US/Salesforce_Research/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR214107"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Platform Engineer - Commercial Services Tools | Veeva | Hungary - Budapest | 2 | ❌ No | 33% | <a href="https://jobs.lever.co/veeva/c45c0a16-1a90-453f-a27c-9baeb352594e"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Platform Engineer - Commercial Services Tools | Veeva | Massachusetts - Boston | 2 | ❌ No | 33% | <a href="https://jobs.lever.co/veeva/47279623-8cbf-42f9-8f41-461c25af2edf"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Machine Learning Research Scientist, Evaluations | Scale AI | San Francisco, CA; Seattle, WA; New York, NY | Not specified | ❌ No | 30% | <a href="https://job-boards.greenhouse.io/scaleai/jobs/4728014005"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
+| Forward Deployed Engineer (Generative AI) | Tiger Analytics Inc. | New York, New York, United States | Not specified | ❌ No | 22% | <a href="https://jobs.workable.com/view/uGk7db6UMPxv7NgUbVqxUK/remote-forward-deployed-engineer-(generative-ai)-in-new-york-at-tiger-analytics-inc."><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Forward Deployed Engineer (Generative AI) | Tiger Analytics Inc. | Chicago, Illinois, United States | Not specified | ❌ No | 22% | <a href="https://jobs.workable.com/view/e7GGPmrPyzhdQXJhVGvaiE/remote-forward-deployed-engineer-(generative-ai)-in-chicago-at-tiger-analytics-inc."><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Forward Deployed Engineer (Generative AI) | Tiger Analytics Inc. | Dallas, Texas, United States | Not specified | ❌ No | 22% | <a href="https://jobs.workable.com/view/ckYTh5LnFp4uLx2PJHHfjS/remote-forward-deployed-engineer-(generative-ai)-in-dallas-at-tiger-analytics-inc."><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Forward Deployed Engineer (Generative AI) | Tiger Analytics Inc. | Austin, Texas, United States | Not specified | ❌ No | 22% | <a href="https://jobs.workable.com/view/idV9WPsubD9CxCoCMEBNzz/remote-forward-deployed-engineer-(generative-ai)-in-austin-at-tiger-analytics-inc."><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Forward Deployed Engineer (Generative AI) | Tiger Analytics Inc. | New York, New York, United States | Not specified | ❌ No | 22% | <a href="https://jobs.workable.com/view/uGk7db6UMPxv7NgUbVqxUK/remote-forward-deployed-engineer-(generative-ai)-in-new-york-at-tiger-analytics-inc."><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer - Intern | Realm | Remote | Not specified | ❌ No | 22% | <a href="https://jobs.ashbyhq.com/realmalliance/a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer Intern (AI-Native) — Fall 2026 | Kognitos | San Jose - HQ | Not specified | ❌ No | 22% | <a href="https://jobs.ashbyhq.com/Kognitos/a3c5bd4c-f6fb-4eb0-b943-e0e1a1d878c5"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Backend Engineer, Agent Tools | TRM Labs | United States | Not specified | ❌ No | 19% | <a href="https://jobs.ashbyhq.com/trm-labs/1eff4d33-7cf1-4682-a548-dcc4abd913f3"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
