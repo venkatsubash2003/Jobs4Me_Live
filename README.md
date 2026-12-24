@@ -13,7 +13,7 @@
   <tr>
     <td align="center"><strong>Domains</strong><br>Data Science, AI/ML, Data Analytics, Software Engineering, ML Engineer</td>
     <td align="center"><strong>Region</strong><br>🇺🇸 USA</td>
-    <td align="center"><strong>Next job fetch in</strong><br>02 hours: 00 minutes</td>
+    <td align="center"><strong>Next job fetch in</strong><br>02 hours: 33 minutes</td>
     <td align="center"><strong>Experience</strong><br>0-2 years</td>
   </tr>
 </table>
@@ -72,9 +72,9 @@ To use the PDF resume parser, place your resume at `resume/resume.pdf`. The work
 ## Latest Matches
 
 <!-- JOBS:START -->
-_Last updated: 2026-12-24 10:00 UTC_
+_Last updated: 2026-12-24 18:27 UTC_
 
-**Showing 1417 roles across 164 posting dates.** H-1B sponsor matches: **100**.
+**Showing 1418 roles across 164 posting dates.** H-1B sponsor matches: **99**.
 
 ### 2027-02-27 · 1 role · 0 H-1B sponsor matches
 
@@ -88,10 +88,12 @@ _Last updated: 2026-12-24 10:00 UTC_
 | --- | --- | --- | ---: | --- | ---: | --- |
 | Project - Software Engineer III | Deloitte | Detroit, Michigan, United States | 2 | ❌ No | 11% | <a href="https://apply.deloitte.com/en_US/careers/JobDetail/Project-Software-Engineer-III/378916"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-12-24 · 2 roles · 0 H-1B sponsor matches
+### 2026-12-24 · 4 roles · 0 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
+| Applied Scientist Intern, CV & Sensor Fusion (Summer 27) | Evolve Technology | Waltham, Massachusetts, United States | Not specified | ❌ No | 52% | <a href="https://apply.workable.com/j/D87892FB3B"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
+| Applied Scientist Intern, CV & Sensor Fusion (Summer 27) | Evolv Technologies Inc. | Waltham, Massachusetts, United States | Not specified | ❌ No | 52% | <a href="https://jobs.workable.com/view/euos96iy4ozNnkYtK626qo/applied-scientist-intern%2C-cv-%26-sensor-fusion-(summer-27)-in-waltham-at-evolv-technologies-inc."><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | AI Research Intern | Intuitive Surgical | Sunnyvale, CA, United States | Not specified | ❌ No | 30% | <a href="https://jobs.smartrecruiters.com/Intuitive/744000168821019"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer, Machine Learning | Ema | Vancouver, BC | Not specified | ❌ No | 22% | <a href="https://jobs.ashbyhq.com/ema/85fe8e2a-c480-4a3b-8f31-ef231ad21f8c"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
@@ -199,10 +201,11 @@ _Last updated: 2026-12-24 10:00 UTC_
 | --- | --- | --- | ---: | --- | ---: | --- |
 | Physical Systems & AI Spring Intern (Austin) | Exowatt | Austin, TX | Not specified | ❌ No | 4% | <a href="https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-12-18 · 24 roles · 0 H-1B sponsor matches
+### 2026-12-18 · 25 roles · 0 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
+| Software Engineer II - Full Stack | Deloitte | Multiple Locations | 2 | ❌ No | 33% | <a href="https://apply.deloitte.com/en_US/careers/JobDetail/Software-Engineer-II-Full-Stack/379384"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer II - Full Stack | Deloitte | Multiple Locations | 2 | ❌ No | 33% | <a href="https://apply.deloitte.com/en_US/careers/JobDetail/Software-Engineer-II-Full-Stack/379041"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer I, Product Engineering - Discovery & Recommendations | Twitch | San Francisco, CA | 1 | ❌ No | 26% | <a href="https://job-boards.greenhouse.io/twitch/jobs/8993679002"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer – Identity & Access Management | Lambda | Bellevue Office | 2 | ❌ No | 26% | <a href="https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -272,7 +275,7 @@ _Last updated: 2026-12-24 10:00 UTC_
 | Policy Development, Technical AI Governance | Anthropic | New York City, NY; San Francisco, CA; Washington, DC | Not specified | ❌ No | 7% | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5499863008"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Power Systems Engineer II | Relativity Space | Cape Canaveral, Florida, United States | 2 | ❌ No | 4% | <a href="https://boards.greenhouse.io/relativity/jobs/8987510002?gh_jid=8987510002"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-12-15 · 28 roles · 0 H-1B sponsor matches
+### 2026-12-15 · 27 roles · 0 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
@@ -294,7 +297,6 @@ _Last updated: 2026-12-24 10:00 UTC_
 | AI Developer - VCTS | Valsoft Corporation | Beirut, Lebanon | Not specified | ❌ No | 19% | <a href="https://apply.workable.com/j/DD069DF709"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Applied AI Engineer Intern | Silna Health | NYC | Not specified | ❌ No | 19% | <a href="https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Applied Scientist III | Expedia Group | Washington - Seattle Campus | Not specified | ❌ No | 19% | <a href="https://expedia.wd108.myworkdayjobs.com/en-US/private/job/Washington---Seattle-Campus/Applied-Scientist-III_R-111292"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Mid. Software Engineer | SBT Global | Plano, TX, United States | Not specified | ❌ No | 19% | <a href="https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017469111"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Development Engineer II | Expedia Group | Washington - Seattle Campus | 2 | ❌ No | 19% | <a href="https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer, Youth Well-Being | OpenAI | San Francisco | Not specified | ❌ No | 19% | <a href="https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | [2027] Security Software Engineer, Early Career | Roblox | San Mateo, CA, United States | 0-2 | ❌ No | 15% | <a href="https://careers.roblox.com/jobs/8431693?gh_jid=8431693"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -340,12 +342,11 @@ _Last updated: 2026-12-24 10:00 UTC_
 | Software Engineer (req-332) | CATHEXIS | Tysons, Virginia, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/fawvf3GoCm7NFwfNBnL1F1/hybrid-software-engineer-(req-332)-in-tysons-at-cathexis"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer, Backend, Billing | Ramp | New York, NY (HQ) | Not specified | ❌ No | 7% | <a href="https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-12-11 · 18 roles · 2 H-1B sponsor matches
+### 2026-12-11 · 17 roles · 1 H-1B sponsor match
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
 | AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services) | Capital One | San Jose CA | Not specified | ✅ Yes | 11% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/AI-Engineer-5--MLX--Agentic-AI--Gen-AI-platform-Services-_R1007499-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Full-Stack Software Engineer 4 (Bank Technology) | Capital One | McLean VA | Not specified | ✅ Yes | 4% | <a href="https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Software-Engineer-4--Bank-Technology-_R1005814-1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | ML PhD Intern - LLMs & Generative AI | Truveta | Seattle, WA | 1 | ❌ No | 44% | <a href="https://job-boards.greenhouse.io/truveta/jobs/6290567004"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Intern, Software Engineer - Enterprise AI | Planet | San Francisco, CA | 2 | ❌ No | 37% | <a href="https://job-boards.greenhouse.io/planetlabs/jobs/8448489"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Machine Learning Engineer | Vapi | San Francisco | Not specified | ❌ No | 26% | <a href="https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
