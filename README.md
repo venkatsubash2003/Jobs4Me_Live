@@ -13,7 +13,7 @@
   <tr>
     <td align="center"><strong>Domains</strong><br>Data Science, AI/ML, Data Analytics, Software Engineering, ML Engineer</td>
     <td align="center"><strong>Region</strong><br>🇺🇸 USA</td>
-    <td align="center"><strong>Next job fetch in</strong><br>00 hours: 31 minutes</td>
+    <td align="center"><strong>Next job fetch in</strong><br>02 hours: 28 minutes</td>
     <td align="center"><strong>Experience</strong><br>0-2 years</td>
   </tr>
 </table>
@@ -72,9 +72,9 @@ To use the PDF resume parser, place your resume at `resume/resume.pdf`. The work
 ## Latest Matches
 
 <!-- JOBS:START -->
-_Last updated: 2026-12-26 17:29 UTC_
+_Last updated: 2026-12-26 21:32 UTC_
 
-**Showing 1430 roles across 165 posting dates.** H-1B sponsor matches: **100**.
+**Showing 1429 roles across 165 posting dates.** H-1B sponsor matches: **100**.
 
 ### 2027-02-27 · 1 role · 0 H-1B sponsor matches
 
@@ -194,8 +194,8 @@ _Last updated: 2026-12-26 17:29 UTC_
 | Multilingual AI Data Annotator & Evaluator - Thai | RWS | Beijing | Not specified | ❌ No | 7% | <a href="https://jobs.lever.co/rws/f8a4c8c2-a29b-4986-93a2-cb58da3ecae3"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Multilingual AI Data Annotator & Evaluator - Vietnamese | RWS | Beijing | Not specified | ❌ No | 7% | <a href="https://jobs.lever.co/rws/1974678e-b722-4d93-9e19-395ee7e8e42a"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer | Activate Care | Indiana, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/v3aS73pr3gjnNr5qw1LGvY/remote-software-engineer-in-indiana-at-activate-care"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Software Engineer | Activate Care | Massachusetts, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/sE3BeJJjBzipYgKDSH9ii1/remote-software-engineer-in-massachusetts-at-activate-care"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer | Activate Care | Texas, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/fEx8Ekk9ufDwUmqtRNojLc/remote-software-engineer-in-texas-at-activate-care"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
+| Software Engineer | Activate Care | Massachusetts, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/sE3BeJJjBzipYgKDSH9ii1/remote-software-engineer-in-massachusetts-at-activate-care"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer - Atlanta Based, Digital Health & AI | Alloy Partners | Atlanta, Georgia, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/eR5vrhi1qguS6iJem3cEGF/hybrid-software-engineer---atlanta-based%2C-digital-health-%26-ai-in-atlanta-at-alloy-partners"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer, Backend - Core Experience | Base Power | Austin, TX | Not specified | ❌ No | 7% | <a href="https://jobs.ashbyhq.com/base-power/02ca6e34-9827-4183-b05c-b73d06038640"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer, Backend - Deployments | Base Power | Austin, TX | Not specified | ❌ No | 7% | <a href="https://jobs.ashbyhq.com/base-power/9ed279a2-a39d-4b75-bbee-bff898b448c3"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -1634,9 +1634,9 @@ _Last updated: 2026-12-26 17:29 UTC_
 | --- | --- | --- | ---: | --- | ---: | --- |
 | Software Engineer - WPF | CaseGuard | Arlington, VA | 2 | ❌ No | 15% | <a href="https://job-boards.greenhouse.io/caseguard/jobs/5420553008"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer II | TheIncLab | Tampa, Florida, United States | Not specified | ❌ No | 11% | <a href="https://jobs.workable.com/view/769o7J6jDVAnvwRZZuYJgd/hybrid-software-engineer-ii-in-tampa-at-theinclab"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
+| Software Engineer II | TheIncLab | Colorado Springs, Colorado, United States | Not specified | ❌ No | 11% | <a href="https://jobs.workable.com/view/dqTbpeXY5qhSHM9Docs7Fu/hybrid-software-engineer-ii-in-colorado-springs-at-theinclab"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer II | TheIncLab | McLean, Virginia, United States | Not specified | ❌ No | 11% | <a href="https://jobs.workable.com/view/p1hcKLwVLoMt5Y6MnydJam/hybrid-software-engineer-ii-in-mclean-at-theinclab"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer II | TheIncLab | Nashville, Tennessee, United States | Not specified | ❌ No | 11% | <a href="https://jobs.workable.com/view/qT1bPqJHZA6ftzmu4zjjwW/hybrid-software-engineer-ii-in-nashville-at-theinclab"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Software Engineer II | TheIncLab | Colorado Springs, Colorado, United States | Not specified | ❌ No | 11% | <a href="https://jobs.workable.com/view/dqTbpeXY5qhSHM9Docs7Fu/hybrid-software-engineer-ii-in-colorado-springs-at-theinclab"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer III | TheIncLab | Colorado Springs, Colorado, United States | Not specified | ❌ No | 11% | <a href="https://jobs.workable.com/view/c9faXPB1yuqmnPtrbeW8rb/hybrid-software-engineer-iii-in-colorado-springs-at-theinclab"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer III | TheIncLab | Nashville, Tennessee, United States | Not specified | ❌ No | 11% | <a href="https://jobs.workable.com/view/u5ZNmzkGBiatdqZeiitBm6/hybrid-software-engineer-iii-in-nashville-at-theinclab"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer III | TheIncLab | McLean, Virginia, United States | Not specified | ❌ No | 11% | <a href="https://jobs.workable.com/view/q7Mf9ZV7gWnaYpY3LoYK8W/hybrid-software-engineer-iii-in-mclean-at-theinclab"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
@@ -1811,14 +1811,13 @@ _Last updated: 2026-12-26 17:29 UTC_
 | Software Engineer, Infrastructure | Rainmaker | El Segundo, CA | Not specified | ❌ No | 11% | <a href="https://jobs.lever.co/make-rain/91bdb036-ae7d-47e4-828b-fb7761665226"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Vehicle Fluid Systems Engineer II | Relativity Space | Long Beach, California, United States | 2 | ❌ No | 7% | <a href="https://boards.greenhouse.io/relativity/jobs/8734508002?gh_jid=8734508002"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
-### 2026-08-24 · 4 roles · 0 H-1B sponsor matches
+### 2026-08-24 · 3 roles · 0 H-1B sponsor matches
 
 | Role | Company | Location | YOE | H1b Sponsorship | Percentage of alignment | Apply link |
 | --- | --- | --- | ---: | --- | ---: | --- |
 | Full Stack Software Engineer, Internal Systems | SpaceX | Cape Canaveral, FL | 2 | ❌ No | 26% | <a href="https://boards.greenhouse.io/spacex/jobs/8741940002?gh_jid=8741940002"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer, Model Runtime | OpenAI | San Francisco | Not specified | ❌ No | 22% | <a href="https://jobs.ashbyhq.com/openai/ec317080-e2d2-4a73-93e6-e0a9ae6fdf96"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 | Software Engineer, AI accelerator Runtime | OpenAI | San Francisco | Not specified | ❌ No | 15% | <a href="https://jobs.ashbyhq.com/openai/9248eab6-74e0-4940-98eb-ca09b17da532"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
-| Quantum Software Engineer - Quantum Error Correction (QEC) | Infleqtion | Chicago, Illinois, United States | Not specified | ❌ No | 7% | <a href="https://jobs.workable.com/view/xm6nyapWiwk2rNDTSjaSzX/hybrid-quantum-software-engineer---quantum-error-correction-(qec)-in-chicago-at-infleqtion"><img alt="Apply" src="https://img.shields.io/badge/Apply-Open-2563eb?style=flat-square"></a> |
 
 ### 2026-08-22 · 2 roles · 0 H-1B sponsor matches
 
